@@ -10,4 +10,5 @@ destroyed ships.
 - Players can use crates/barrels to get to the upper side of the docks instead of using the stairs, great way to flank. 
 
 **Process Journal**
+
 [Part1](https://github.com/Gearshead19/Underground-Docks/wiki/Process-Journal-Part-1)
