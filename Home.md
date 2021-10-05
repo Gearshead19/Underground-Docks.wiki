@@ -6,6 +6,8 @@ destroyed ships.
 
 [Project Manifesto](https://github.com/Gearshead19/Underground-Docks/wiki/Manifesto)
 
+[Overview and Theme](https://github.com/Gearshead19/Underground-Docks/wiki/Overview-and-Theme)
+
 **Process Journal**
 
 [Part1](https://github.com/Gearshead19/Underground-Docks/wiki/Process-Journal-Part-1)
