@@ -10,6 +10,8 @@ destroyed ships.
 
 [2D Top-down Map](https://github.com/Gearshead19/Underground-Docks/wiki/2D-Top-down-Map)
 
+[Metrics](https://github.com/Gearshead19/Underground-Docks/wiki/Metrics)
+
 **Process Journal**
 
 [Part1](https://github.com/Gearshead19/Underground-Docks/wiki/Process-Journal-Part-1)
