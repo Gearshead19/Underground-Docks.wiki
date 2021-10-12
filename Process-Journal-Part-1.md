@@ -26,3 +26,10 @@ Project has started. Today I've created this Repository and started to add more 
 **10/10/21**
 * Added shipping containers to map. Adjusting their height based on player character.
 * Added cane machine to map. Going to add small room inside of cane for extra cover for player and another area to view center ship.
+
+**10/11/21**
+* Created smaller boats to place around the water. These will work as ways for the player to get back on the port/dock.
+* Used the centers boat mass as a bridge for players to use as an alternate way to get on and off the ship.
+* Added final wall placement for the 4 sides of the map.
+* Created box/barrel/big box environment items to place around the map. These can be used in multiple ways. Players can jump on them to get to higher spots, can be used as cover, and also as alternate routes. 
+* Player Deathmatch spawn was added, just 1 for right now. 
