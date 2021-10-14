@@ -6,3 +6,5 @@ I created a grey box version of Underground Docks based off of my 2D Top Down Ma
 
 # Grey Box Map Walkthrough
 Video below will walk through some key features of the map and its design. 
+
+[Grey Box Design Walkthrough for Underground Docks](https://youtu.be/VQOCwbIS85E)
