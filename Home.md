@@ -11,6 +11,12 @@ destroyed ships.
 
 4. [Grey Box Iterations](https://github.com/Gearshead19/Underground-Docks/wiki/Grey-Box-Iteration)
 
+5. [Playtest 2](https://github.com/Gearshead19/Underground-Docks/wiki/Playtest-2)
+
+6. [Texturing](https://github.com/Gearshead19/Underground-Docks/wiki/Texturing)
+
+7. [Lighting](https://github.com/Gearshead19/Underground-Docks/wiki/Lighting)
+
 [Project Manifesto](https://github.com/Gearshead19/Underground-Docks/wiki/Manifesto)
 
 [Metrics](https://github.com/Gearshead19/Underground-Docks/wiki/Metrics)
