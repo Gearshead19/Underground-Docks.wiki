@@ -28,6 +28,6 @@ destroyed ships.
 [Playtest 2](https://github.com/Gearshead19/Underground-Docks/wiki/Playtest-2)
 
 
-**Process Journal**
+# Process Journal
 
 [Part1](https://github.com/Gearshead19/Underground-Docks/wiki/Process-Journal-Part-1)
