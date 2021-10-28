@@ -52,4 +52,29 @@ Project has started. Today I've created this Repository and started to add more 
 * Trains added inside of supply storage building.
 
 **10/16/21**
-* 
+* Created new pages on project wiki page. 
+* Continued work on map, added details to areas around map.
+
+**10/19/21**
+* Continued work on map, added more details. Center ship was given new look.
+
+**10/22/21**
+* Playtests were held on the previous day and going over feedback today.
+* Feedback was used to better the map. Fixing trains that didn't work. Adding more pickups.
+
+**10/23/21**
+* Continued work on map, adding textures and working on lighting.
+* Texture work is done for all boxes and portside of the map.
+
+**10/24/21**
+* Continued working on my map, finished the texturing around the whole map today.
+* Began to add some lighting, to test lighting I placed lighting down then started the map in the compiler. 
+
+**10/26/21**
+* Finishing the last of the lighting for the map. 
+* Fixed some textures and finished up all lighting.
+
+**10/28/21**
+* Another playetest was conducted today. 6 player deathmatch. Gave out survey online to get final feedback for map.
+* Playtest 3 page was created to explain today's results.
+* Map Video Walkthrough page created on project wiki.
