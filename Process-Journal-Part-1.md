@@ -39,8 +39,17 @@ Project has started. Today I've created this Repository and started to add more 
 * Cover created from Boxes. Cover has been placed in areas where it makes sense.
 * Weapons added around the map.
 * Health, Armor, and Ammo added around the map.
+
 **10/13/21**
 * 8 Deathmatch player spawns have been added around the map.
 * Roof finally added to map.
 * New pages added to wiki. Grey Box and Metrics.
 * Video walk through of grey box version of map added to Grey Box wiki page. Image also added in same location.
+
+**10/15/21**
+* Trains created around the map to help players get to higher areas.
+* Supply storage building added to bottom left corner of map.
+* Trains added inside of supply storage building.
+
+**10/16/21**
+* 
